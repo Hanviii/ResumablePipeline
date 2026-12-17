@@ -1,0 +1,25 @@
+[2026-11-30 22:37:01] Pipeline started.
+[2026-11-30 22:37:01] Total input files: 3
+[2026-11-30 22:37:01] Checking stage_01_trim
+[2026-11-30 22:37:02] Executing stage_01_trim
+[2026-11-30 22:37:02] file1.txt processed successfully.
+[2026-11-30 22:37:02] file2.txt processed successfully.
+[2026-11-30 22:37:02] file3.txt processed successfully.
+[2026-11-30 22:37:02] stage_01_trim completed successfully.
+[2026-11-30 22:37:02] Checkpoint saved.
+[2026-11-30 22:37:02] Checking stage_02_uppercase
+[2026-11-30 22:37:02] Executing stage_02_uppercase
+[2026-11-30 22:37:02] file1.txt processed successfully.
+[2026-11-30 22:37:02] file2.txt processed successfully.
+[2026-11-30 22:37:02] file3.txt processed successfully.
+[2026-11-30 22:37:02] stage_02_uppercase completed successfully.
+[2026-11-30 22:37:02] Checkpoint saved.
+[2026-11-30 22:37:02] Checking stage_03_number
+[2026-11-30 22:37:02] Executing stage_03_number
+[2026-11-30 22:37:02] file1.txt processed successfully.
+[2026-11-30 22:37:02] file2.txt processed successfully.
+[2026-11-30 22:37:02] file3.txt processed successfully.
+[2026-11-30 22:37:02] stage_03_number completed successfully.
+[2026-11-30 22:37:02] Checkpoint saved.
+[2026-11-30 22:37:02] All stages completed successfully.
+[2026-11-30 22:37:02] Final summary generated.

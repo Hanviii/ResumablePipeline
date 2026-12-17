@@ -1,0 +1,16 @@
+[2026-11-30 22:37:37] Pipeline started.
+[2026-11-30 22:37:37] Total input files: 3
+[2026-11-30 22:37:37] Checking stage_01_trim
+[2026-11-30 22:37:37] Executing stage_01_trim
+[2026-11-30 22:37:37] file1.txt processed successfully.
+[2026-11-30 22:37:37] file2.txt processed successfully.
+[2026-11-30 22:37:37] file3.txt processed successfully.
+[2026-11-30 22:37:37] stage_01_trim completed successfully.
+[2026-11-30 22:37:37] Checkpoint saved.
+[2026-11-30 22:37:37] Checking stage_02_uppercase
+[2026-11-30 22:37:37] Executing stage_02_uppercase
+[2026-11-30 22:37:37] file1.txt processed successfully.
+[2026-11-30 22:37:37] Simulated failure at stage_uppercase.
+[2026-11-30 22:37:37] Pipeline failed or interrupted.
+[2026-11-30 22:37:37] Temporary stage output removed.
+[2026-11-30 22:37:37] Previous successful stages preserved.
